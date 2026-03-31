@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+qiskit
+qiskit-aer
+qiskit-machine-learning
+joblib
+neurokit2
+wfdb
+python-multipart
+pydantic
